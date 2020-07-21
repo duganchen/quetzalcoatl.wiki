@@ -8,9 +8,8 @@ Nevertheless, here are some things to test:
 
 ## Connecting
 
-* attempting to connect to a nonexistent hostname
 * attempting to connect when MPD is not running
-* attempting to connect to a Unix socket path that doesn't exit
+* attempting to connect to a Unix socket path that doesn't exist
 * connecting successfully
 * The connection was lost (and make sure you can reconnect!)
 
