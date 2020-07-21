@@ -27,12 +27,14 @@ Nevertheless, here are some things to test:
 * The queue was saved (error conditions?)
 * A song in the queue was double-clicked on
 * The song progress slider was dragged
-* "Playlists" node is expanded
-* "Genres" node is expanded
-* "Albums" node is expanded
-* "Artists" node is expanded
-* "/" node is expanded
-* "Songs" node is expanded
+* "Playlists" node is expanded and a playlist is doubleclicked
+* "Genres" node is expanded until the user double-clicks on a song in "All Songs"
+* "Genres" node is expanded until the user double clicks on a song under an album
+* "Albums" node is expanded until the user double clicks on a song
+* "Artists" node is expanded until the user double clicks on a song under "All Songs"
+* "Albums" node is expanded until the user double clicks on a song
+* "/" node is expanded until the user double clicks on a song
+* "Songs" node is expanded and the user double clicks on a song
 * Songs are dragged around in the playlist
 * Songs are dragged from the database to the playlist
 
