@@ -37,4 +37,5 @@ Nevertheless, here are some things to test:
 * "Songs" node is expanded and the user double clicks on a song
 * Songs are dragged around in the playlist
 * Songs are dragged from the database to the playlist
+* An attempt to delete a playlist fails (perhaps it's an .m3u embedded into a FLAC)
 
